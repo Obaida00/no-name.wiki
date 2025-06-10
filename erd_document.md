@@ -96,7 +96,7 @@ erDiagram
 ## Entity Descriptions
 
 ### Users
-Represents all users of the system, including administrators, pharmacy managers, and pharmacists.
+Represents all users of the system, including pharmacy managers, and pharmacists.
 - **id**: Unique identifier for each user
 - **name**: Full name of the user
 - **username**: Unique username for login

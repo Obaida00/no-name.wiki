@@ -5,24 +5,7 @@ This document outlines the key user roles in the Pharmacy Management System and 
 
 ## User Roles and Responsibilities
 
-### 1. System Administrator
-
-**Role Description:**
-The System Administrator has complete control over the entire system and its data. They are responsible for the overall system maintenance, configuration, and user management.
-
-**Responsibilities:**
-- Manage user accounts (create, update, delete)
-- Configure system-wide settings
-- Monitor system performance
-- Generate system-wide reports
-
-**Key Use Cases:**
-- Creating and managing pharmacy entities in the system
-- Assigning pharmacy ownership to manager users
-- Managing system master data (product categories, etc.)
-- Monitoring system usage and performance
-
-### 2. Pharmacy Manager (Owner)
+### 1. Pharmacy Manager (Owner)
 
 **Role Description:**
 Pharmacy Managers are the owners or designated managers of specific pharmacies. They have control over their pharmacy's staff, inventory, contracts, and business operations.
@@ -51,7 +34,7 @@ Pharmacy Managers are the owners or designated managers of specific pharmacies. 
 - Analyzing pharmacy performance metrics
 - Setting and modifying product pricing
 
-### 3. Pharmacist
+### 2. Pharmacist
 
 **Role Description:**
 Pharmacists are the front-line staff who interact with patients, manage day-to-day operations, and handle sales and inventory at the pharmacy level.
@@ -73,6 +56,11 @@ Pharmacists are the front-line staff who interact with patients, manage day-to-d
 - Generating product reports
 
 ## System Interactions Example
+
+### First time user who owns a pharmacy
+1. User visits the website and creates new account
+2. User creates a new pharmacy and becomes a "Manager"
+3. User starts managing his pharmacy by creating new contracts, adding new products, etc..
 
 ### Sales Process Sequence
 1. Patient requests medication
