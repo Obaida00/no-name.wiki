@@ -35,6 +35,8 @@ erDiagram
         INTEGER monthly_salary
         UUID shift FK
         UUID pharmacy FK
+        VARCHAR employee_certificate_number
+        DATE employee_certificate_issue_date
     }
     
     shifts {
@@ -111,6 +113,8 @@ Represents employment contracts between users (pharmacists) and pharmacies.
 - **monthly_salary**: Salary amount
 - **shift**: Reference to the work shift
 - **pharmacy**: Reference to the pharmacy where the pharmacist works
+- **employee_certificate_number**: Employee's certificate number (optional)
+- **employee_certificate_issue_date**: Date when the employee certificate was issued (optional)
 
 ### Shifts
 Defines work schedules for pharmacists.
